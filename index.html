@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ru" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191511">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="description" content="Нарстрой — полусухая стяжка пола в Санкт-Петербурге и Ленинградской области. Работаем по договору с гарантией 5 лет.">
+  <title>Нарстрой — полусухая стяжка пола</title>
+  <link rel="preload" href="assets/hero-poster.jpg" as="image">
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quiz.css">
+  <link rel="stylesheet" href="work.css">
+  <link rel="stylesheet" href="assets/technology/technology.css">
+  <script defer src="assets/technology/vendor/gsap.min.js"></script>
+  <script defer src="assets/technology/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/technology/technology.js"></script>
+  <script defer src="assets/reviews.js"></script>
+  <script src="hero.js" defer></script>
+  <script src="benefits.js" defer></script>
+  <script src="quiz.js" defer></script>
+  <script src="work.js" defer></script>
+  <script src="assets/footer.js" defer></script>
+  <script src="assets/header.js" defer></script>
+  <script src="assets/page-progress.js" defer></script>
+</head>
+<body>
+  <div class="page-progress" aria-hidden="true" hidden><span></span></div>
+  <header class="site-header">
+    <a class="site-header__brand" href="#top" aria-label="Нарстрой, в начало страницы">НАРСТРОЙ</a>
+    <nav id="site-nav" class="site-header__nav" aria-label="Разделы сайта">
+      <a href="#benefits">Преимущества</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#work">Работы</a>
+      <a href="#quiz">Расчёт</a>
+      <a href="#technology">Технология</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="site-header__actions">
+      <button class="site-header__toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <a class="site-header__call" href="tel:+79114000401" aria-label="Позвонить">
+        <span>Позвонить</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M7.4 3.8 9.5 8a1 1 0 0 1-.2 1.2l-1.6 1.6a13 13 0 0 0 5.5 5.5l1.6-1.6a1 1 0 0 1 1.1-.2l4.2 2.1a1 1 0 0 1 .5 1.1l-.5 2a1.5 1.5 0 0 1-1.5 1.1A17 17 0 0 1 3.2 5.3a1.5 1.5 0 0 1 1.1-1.5l2-.5a1 1 0 0 1 1 .5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section id="top" class="hero" tabindex="-1" aria-label="Полусухая стяжка пола от Нарстрой">
+      <div class="hero__stage">
+        <div class="hero__backdrop" aria-hidden="true">
+          <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" src="assets/hero.mp4"></video>
+        </div>
+
+        <div class="hero__scenes">
+          <div class="scene scene--intro">
+            <div class="scene__content" data-enter>
+              <h1 class="scene__title"><span class="reveal">Всё начинается</span> <span class="reveal">с основания.</span></h1>
+              <p class="scene__copy">Полусухая стяжка пола за 1 день.</p>
+            </div>
+          </div>
+
+          <div class="scene scene--benefit">
+            <div class="scene__content">
+              <h2 class="scene__title"><span class="reveal">Не просто</span> <span class="reveal">ровный пол.</span></h2>
+              <p class="scene__copy">Прочное основание для дальнейшей<br class="desktop-break"> отделки без лишних рисков.</p>
+            </div>
+          </div>
+
+          <div class="scene scene--proof">
+            <div class="scene__content">
+              <h2 class="scene__title"><span class="reveal">Точность.</span> <span class="reveal">Скорость.</span> <span class="reveal">Ответственность.</span></h2>
+              <p class="scene__copy">Собственные бригады и техника.<br>Работаем по договору с гарантией 5 лет.</p>
+            </div>
+          </div>
+
+          <div class="scene scene--action">
+            <div class="scene__content">
+              <h2 class="scene__title"><span class="reveal">Начните</span> <span class="reveal">с правильного</span> <span class="reveal">основания.</span></h2>
+              <p class="scene__copy">Бесплатный замер и расчёт стоимости<br class="desktop-break"> вашего объекта.</p>
+              <a class="button button--primary" href="tel:+79114000401" aria-label="Бесплатный замер — позвонить в Нарстрой">
+                <span class="button__label">
+                  <span>Бесплатный замер</span>
+                  <span aria-hidden="true">Бесплатный замер</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="benefits" aria-labelledby="benefits-title">
+      <div class="benefits__stage">
+        <h2 id="benefits-title">Преимущества</h2>
+
+        <article class="benefits__chapter">
+          <div class="benefits__content">
+            <h3 class="benefits__title">Более 10 лет<br>опыта</h3>
+            <p class="benefits__copy">Работаем без посредников в квартирах, домах и коммерческих помещениях.</p>
+          </div>
+          <div class="benefits__visual">
+            <img src="assets/benefits/experience.jpg" alt="Два мастера проверяют уровень пола в строящемся помещении" width="1200" height="1028" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="benefits__chapter">
+          <div class="benefits__content">
+            <h3 class="benefits__title">Ходить можно<br>на следующий день</h3>
+            <p class="benefits__copy">Уже на следующий день после укладки можно зайти на объект и осмотреть пол.</p>
+          </div>
+          <div class="benefits__visual">
+            <img src="assets/benefits/nextday.jpg" alt="Рабочий делает шаг по ровной поверхности стяжки" width="1200" height="1028" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="benefits__chapter">
+          <div class="benefits__content">
+            <h3 class="benefits__title">Материалы<br>закупаем сами</h3>
+            <p class="benefits__copy">Берём закупку на себя: цемент М500, мытый песок, фиброволокно и расходные материалы.</p>
+          </div>
+          <div class="benefits__visual">
+            <img src="assets/benefits/materials.jpg" alt="Рабочий проверяет мешки цемента и другие материалы для стяжки" width="1200" height="1028" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="benefits__chapter">
+          <div class="benefits__content">
+            <h3 class="benefits__title">Подача смеси<br>до 24-го этажа</h3>
+            <p class="benefits__copy">Готовим смесь внизу и подаём её по шлангу прямо к месту укладки.</p>
+          </div>
+          <div class="benefits__visual">
+            <img src="assets/benefits/pump.jpg" alt="Растворонасос со шлангом у строящейся многоэтажки" width="1200" height="1028" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+      <div class="reviews__intro">
+        <h2 id="reviews-title"><span class="reveal">Нам доверяют</span></h2>
+        <p>В отзывах на Авито заказчики отмечают качество стяжки, соблюдение сроков и то, что мастера остаются на связи.</p>
+      </div>
+      <div class="reviews__profile">
+        <p class="reviews__rating">5,0<span> / 5</span></p>
+        <p class="reviews__detail">35 отзывов в профиле на 24.11.2026</p>
+        <a class="button button--reviews" href="https://www.avito.ru/brands/i28328368">
+          <span class="button__label">
+            <span>Читать отзывы на Авито</span>
+            <span aria-hidden="true">Читать отзывы на Авито</span>
+          </span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+    <section id="work" class="work" aria-labelledby="work-title">
+      <header class="work__heading">
+        <h2 id="work-title">Примеры стяжки</h2>
+      </header>
+
+      <div class="work__stage" role="group" aria-label="Галерея объектов">
+        <ol class="work__list">
+          <li class="work__case">
+            <h3>Квартира</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/apartment-left.jpg" alt="Гостиная с ровной стяжкой и высокими окнами" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/apartment-right.jpg" alt="Готовая стяжка у дверного проёма в квартире" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Частный дом</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/house-left.jpg" alt="Стяжка в гостиной с панорамными окнами" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/house-right.jpg" alt="Та же стяжка в части гостиной у камина" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Офис</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/office-left.jpg" alt="Большой офисный этаж перед отделкой" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/office-right.jpg" alt="Ровная стяжка между бетонными опорами офиса" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Магазин</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/retail-left.jpg" alt="Стяжка в торговом помещении с арочными окнами" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/retail-right.jpg" alt="Торговое помещение с рисунком света на готовой стяжке" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Склад</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/warehouse-left.jpg" alt="Ровная стяжка в большом складском зале" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/warehouse-right.jpg" alt="Стяжка у погрузочных ворот склада" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Ресторан</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/restaurant-left.jpg" alt="Стяжка под кирпичными сводами ресторана" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/restaurant-right.jpg" alt="Стяжка между соседними залами ресторана" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Таунхаус</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/townhouse-left.jpg" alt="Стяжка у лестницы в таунхаусе" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/townhouse-right.jpg" alt="Та же стяжка у панорамного окна таунхауса" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Мастерская</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/studio-left.jpg" alt="Стяжка в мастерской с высокими окнами" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/studio-right.jpg" alt="Стяжка вдоль ряда опор в мастерской" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Шоурум</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/showroom-left.jpg" alt="Стяжка в выставочном пространстве с изогнутыми стенами" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/showroom-right.jpg" alt="Готовая поверхность пола у перегородки шоурума" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+          <li class="work__case">
+            <h3>Гараж</h3>
+            <div class="work__panel work__panel--left">
+              <img class="work__shot" src="assets/work/parking-left.jpg" alt="Ровный серый пол в гараже на несколько машин" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="work__panel work__panel--right">
+              <img class="work__shot" src="assets/work/parking-right.jpg" alt="Стяжка у въезда в гараж" width="768" height="1024" loading="lazy" decoding="async">
+            </div>
+          </li>
+        </ol>
+
+        <div class="work__card" hidden>
+          <p class="work__kind">Наши работы</p>
+          <p class="work__type" role="status" aria-atomic="true"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz" aria-labelledby="quiz-title">
+      <div class="quiz__intro">
+        <h2 id="quiz-title">Рассчитаем стоимость стяжки</h2>
+        <p>Расскажите об объекте, чтобы мы могли подготовить расчёт для вас.</p>
+      </div>
+
+      <div class="quiz__work">
+        <form id="quote-form" action="/api/quote" method="post" hidden novalidate>
+          <div class="quiz__progress">
+            <p class="quiz__count" role="status">Шаг 1 из 4</p>
+            <progress class="quiz__meter" aria-label="Прогресс квиза" value="1" max="4"></progress>
+          </div>
+          <div class="quiz__steps">
+            <fieldset class="quiz__step">
+              <legend tabindex="-1">Какой у вас объект?</legend>
+              <div class="quiz__choices">
+                <label class="quiz__choice" data-preview="apartment">
+                  <input type="radio" name="property" value="apartment" required>
+                  <img src="assets/quiz/apartment.jpg" alt="" width="60" height="52" loading="lazy">
+                  <span>Квартира</span>
+                </label>
+                <label class="quiz__choice" data-preview="house">
+                  <input type="radio" name="property" value="house" required>
+                  <img src="assets/quiz/house.jpg" alt="" width="60" height="52" loading="lazy">
+                  <span>Частный дом</span>
+                </label>
+                <label class="quiz__choice" data-preview="commercial">
+                  <input type="radio" name="property" value="commercial" required>
+                  <img src="assets/quiz/commercial.jpg" alt="" width="60" height="52" loading="lazy">
+                  <span>Коммерческое помещение</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz__step" hidden disabled>
+              <legend tabindex="-1">Где находится объект?</legend>
+              <div class="quiz__fields">
+                <label class="quiz__field">
+                  <span>Адрес объекта</span>
+                  <input type="text" name="address" autocomplete="street-address" placeholder="Город, улица, дом" maxlength="250" required>
+                </label>
+                <label class="quiz__field">
+                  <span>Площадь, м²</span>
+                  <input type="text" name="area" inputmode="decimal" placeholder="Например, 75" maxlength="12" required>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz__step" hidden disabled>
+              <legend tabindex="-1">Когда начнём?</legend>
+              <div class="quiz__choices">
+                <label class="quiz__choice">
+                  <input type="radio" name="start" value="days" required>
+                  <span>В ближайшие дни</span>
+                </label>
+                <label class="quiz__choice">
+                  <input type="radio" name="start" value="month" required>
+                  <span>В течение месяца</span>
+                </label>
+                <label class="quiz__choice">
+                  <input type="radio" name="start" value="later" required>
+                  <span>Позже</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz__step" hidden disabled>
+              <legend tabindex="-1">Куда сообщить расчёт?</legend>
+              <p class="quiz__note">Оставьте номер. Позвоним, чтобы уточнить детали и сообщить стоимость.</p>
+              <label class="quiz__field">
+                <span>Номер телефона</span>
+                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+              </label>
+            </fieldset>
+          </div>
+          <p class="quiz__error" role="alert"></p>
+          <div class="quiz__controls">
+            <button class="quiz__back" type="button" hidden>← <span>Назад</span></button>
+            <button class="button button--quiz" type="submit"><span>Далее</span><span aria-hidden="true">→</span></button>
+            <a class="button button--quiz" href="tel:+79114000401" data-preview-call hidden>Позвонить для расчёта</a>
+          </div>
+        </form>
+
+        <div class="quiz__success" hidden>
+          <span class="quiz__check" aria-hidden="true">✓</span>
+          <h3 tabindex="-1">Заявка принята</h3>
+          <p>Данные объекта сохранены. Мы свяжемся с вами по указанному номеру, чтобы обсудить расчёт.</p>
+          <button class="quiz__back quiz__restart" type="button">Рассчитать другой объект <span aria-hidden="true">↺</span></button>
+        </div>
+
+        <noscript><p>Для расчёта стоимости позвоните нам по номеру <a href="tel:+79114000401">+7 (911) 400-04-01</a>.</p></noscript>
+      </div>
+    </section>
+    <section id="technology" class="tech" aria-label="Технология и результат">
+      <video class="tech__mobile-film" muted playsinline loop autoplay preload="none"
+        width="1344" height="768" poster="assets/technology/poster.webp" aria-label="Видео о технологии стяжки">
+        <source src="assets/technology/film.mp4" type="video/mp4" media="(max-width: 700px)">
+      </video>
+      <div class="tech__stage">
+        <div class="tech__screen" aria-hidden="true">
+          <img class="tech__still" src="assets/technology/poster.webp" alt="" width="1120" height="640" loading="lazy">
+          <video class="tech__film" muted playsinline preload="none" aria-hidden="true"></video>
+          <div class="tech__shade"></div>
+        </div>
+        <img class="tech__static tech__poster" src="assets/technology/poster.webp" alt="" width="1120" height="640" loading="lazy">
+
+        <article class="tech__scene tech__detail" data-frame="film-layer">
+          <img class="tech__static" src="assets/technology/film-layer.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Подготовка</span> <span class="reveal">основания.</span></h2>
+          <div class="tech__callout">
+            <h3>Изоляционная плёнка</h3>
+            <p>Формирует разделительный слой между основанием и стяжкой.</p>
+          </div>
+          <svg class="tech__guide" aria-hidden="true" data-point="830 525"><path pathLength="1"/><circle r="4"/></svg>
+        </article>
+
+        <article class="tech__scene tech__detail" data-frame="perimeter">
+          <img class="tech__static" src="assets/technology/perimeter.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Внимание</span> <span class="reveal">к каждой детали.</span></h2>
+          <div class="tech__callout">
+            <h3>Демпферная лента</h3>
+            <p>Отделяет стяжку от стен и других вертикальных конструкций, позволяя компенсировать деформации.</p>
+          </div>
+          <svg class="tech__guide" aria-hidden="true" data-point="620 345"><path pathLength="1"/><circle r="4"/></svg>
+        </article>
+
+        <article class="tech__scene tech__mix" data-frame="mixture">
+          <img class="tech__static" src="assets/technology/mixture.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Качество начинается</span> <span class="reveal">с состава.</span></h2>
+          <div class="tech__material">
+            <div class="tech__material-copy"><h3><span class="reveal">Евроцемент М500</span></h3><p>Связующий компонент полусухой смеси.</p></div>
+          </div>
+          <div class="tech__material">
+            <div class="tech__material-copy"><h3><span class="reveal">Мытый крупнозернистый песок</span></h3><p>Фракция 2,2–2,5. Минеральный заполнитель смеси.</p></div>
+          </div>
+          <div class="tech__material">
+            <div class="tech__material-copy"><h3><span class="reveal">Фиброволокно</span></h3><p>Дисперсное армирование, способствующее снижению риска образования усадочных трещин.</p><p class="tech__note">Для тёплого пола применяем пластификатор по технологии конкретного объекта.</p></div>
+          </div>
+        </article>
+
+        <article class="tech__scene tech__machine" data-frame="spread">
+          <img class="tech__static" src="assets/technology/spread.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Сила механизации.</span></h2>
+          <div class="tech__body"><p>Приготавливаем полусухую смесь с контролем водоцементного соотношения и подаём её на объект с помощью растворонасоса.</p><p class="tech__fact">Подача смеси до 24-го этажа.</p></div>
+        </article>
+
+        <article class="tech__scene tech__finish" data-frame="finish">
+          <img class="tech__static" src="assets/technology/finish.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Последний штрих.</span></h2>
+          <p class="tech__body">Затираем поверхность специальным инструментом, формируя ровное основание для последующих отделочных работ.</p>
+        </article>
+
+        <article class="tech__scene tech__result" data-frame="result">
+          <img class="tech__static" src="assets/technology/result.webp" alt="" width="1120" height="640" loading="lazy">
+          <h2 class="tech__title"><span class="reveal">Ровная поверхность.</span> <span class="reveal">Прочное основание.</span></h2>
+          <div class="tech__body tech__facts"><p>До 400 м² за день.</p><p>5 лет гарантии на работы.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <div class="faq__list">
+        <details class="faq__item" name="narstroy-faq" open>
+          <summary><span>От чего зависит стоимость стяжки пола?</span></summary>
+          <div class="faq__answer"><p>Стоимость рассчитывается индивидуально с учётом параметров объекта: площади, необходимой толщины слоя, состояния основания и условий выполнения работ. Бесплатно проведём замер и согласуем стоимость до начала работ.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Действительно ли можно сделать стяжку за один день?</span></summary>
+          <div class="faq__answer"><p>Производительность нашего оборудования и бригад — до 400 м² за день. Точный срок зависит от объёма и условий на объекте. Согласуем его до начала работ.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Когда можно ходить по стяжке и продолжать ремонт?</span></summary>
+          <div class="faq__answer"><p>Как правило, ходить по стяжке можно уже на следующий день. Через 10–14 дней можно переходить к другим этапам отделочных работ, если состояние основания это позволяет. Перед укладкой напольного покрытия необходимо учитывать остаточную влажность стяжки и требования производителя покрытия. Готовность к ходьбе не означает полное высыхание.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Кто закупает материалы для стяжки?</span></summary>
+          <div class="faq__answer"><p>Закупку необходимых материалов берём на себя. Используем цемент М500, мытый песок, фиброволокно, демпферную ленту и изоляционную плёнку. Для тёплого пола предусмотрен пластификатор. Состав материалов согласовывается с учётом особенностей объекта.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Можно ли сделать стяжку в квартире на высоком этаже?</span></summary>
+          <div class="faq__answer"><p>Да. Используем механизированную подачу смеси по шлангам с помощью растворонасосов. Наше оборудование позволяет подавать смесь до 24-го этажа. Возможность подачи на конкретном объекте уточняется с учётом расположения оборудования и маршрута шлангов.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Подходит ли полусухая стяжка под тёплый пол?</span></summary>
+          <div class="faq__answer"><p>Полусухая технология может применяться при устройстве тёплого пола. Толщину стяжки и состав смеси подбирают с учётом конструкции системы отопления и основания. Сообщите о наличии тёплого пола при замере, чтобы учесть его в расчёте.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Под какие напольные покрытия подходит стяжка?</span></summary>
+          <div class="faq__answer"><p>Полусухая стяжка служит основанием для плитки, ламината, паркета, линолеума и других покрытий. Необходимость дополнительной подготовки зависит от требований выбранного покрытия, ровности и остаточной влажности основания.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Безопасна ли полусухая стяжка для соседей снизу?</span></summary>
+          <div class="faq__answer"><p>При приготовлении полусухой смеси используется минимально необходимое количество воды. Строгое соблюдение водоцементного соотношения снижает риск протечек и обеспечивает прочность стяжки.</p></div>
+        </details>
+        <details class="faq__item" name="narstroy-faq">
+          <summary><span>Нужно ли дополнительно выравнивать пол после стяжки?</span></summary>
+          <div class="faq__answer"><p>Поверхность стяжки затирается специальным инструментом. Точность выравнивания составляет ±2 мм, благодаря чему получается гладкое и ровное основание под финишное напольное покрытие.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer id="contacts" class="site-footer">
+    <div class="site-footer__panel">
+      <div class="site-footer__bar">
+        <div class="site-footer__contact">
+          <span>Связаться с нами</span>
+          <a class="site-footer__phone" href="tel:+79114000401">+7 (911) 400-04-01</a>
+        </div>
+        <nav class="site-footer__channels" aria-label="Мессенджеры">
+          <a href="https://wa.me/79114000401">WhatsApp</a>
+          <a href="https://t.me/+79114000401">Telegram</a>
+          <details class="site-footer__max">
+            <summary>MAX</summary>
+            <div class="site-footer__max-info">
+              <p>Номер для поиска в MAX — <a href="tel:+79114000401">+7 (911) 400-04-01</a>.</p>
+              <button type="button" hidden>Скопировать номер</button>
+              <span role="status"></span>
+            </div>
+          </details>
+        </nav>
+        <a class="site-footer__up" href="#top" aria-label="В начало страницы">↑</a>
+      </div>
+      <div class="site-footer__wordmark"><span>НАРСТРОЙ</span></div>
+    </div>
+  </footer>
+</body>
+</html>
