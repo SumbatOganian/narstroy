@@ -251,15 +251,15 @@ a { -webkit-tap-highlight-color: transparent; }
 
 @media (prefers-reduced-motion: no-preference) {
   .site-header__nav a > span::after {
-    transition: transform .28s var(--ease-out), opacity .16s ease;
+    transition: transform .6s ease-in-out, opacity .22s ease;
   }
 }
 
 .site-header__actions { display: flex; justify-self: end; }
 .site-header__toggle, .site-header__call svg { display: none; }
 .site-header__call.button {
-  --button-border: currentColor;
-  --button-hover-border: currentColor;
+  --button-border: var(--accent);
+  --button-hover-border: var(--accent);
   --button-hover: color-mix(in srgb, currentColor 10%, transparent);
   padding: .5em 1.25em;
   font-size: 14px;
