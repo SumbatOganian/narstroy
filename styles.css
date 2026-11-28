@@ -207,7 +207,6 @@ a { -webkit-tap-highlight-color: transparent; }
 }
 
 .site-header a[data-tone="dark"] { color: #000; }
-.site-header a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .site-header a:focus-visible { outline-color: currentColor; outline-offset: 2px; }
 
 .site-header__brand {
@@ -225,9 +224,48 @@ a { -webkit-tap-highlight-color: transparent; }
   font-weight: 500;
 }
 
+.site-header__nav a > span { position: relative; }
+
+.site-header__nav a > span::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -.35em;
+  height: 1px;
+  border-radius: 1px;
+  background: currentColor;
+  opacity: 0;
+  transform: scaleX(.035);
+}
+
+.site-header__nav a:focus-visible > span::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-header__nav a:hover > span::after {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-header__nav a > span::after {
+    transition: transform .28s var(--ease-out), opacity .16s ease;
+  }
+}
+
 .site-header__actions { display: flex; justify-self: end; }
 .site-header__toggle, .site-header__call svg { display: none; }
-.site-header__call { font-size: 14px; font-weight: 500; }
+.site-header__call.button {
+  --button-border: currentColor;
+  --button-hover-border: currentColor;
+  --button-hover: color-mix(in srgb, currentColor 10%, transparent);
+  padding: .5em 1.25em;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+}
 
 @media (max-width: 880px) {
   :root { --header-clearance: calc(var(--header-safe-top) + 94px); }
@@ -828,8 +866,14 @@ a { -webkit-tap-highlight-color: transparent; }
     pointer-events: auto;
   }
 
-  .site-header--enhanced .site-header__call { justify-content: center; min-width: 44px; }
-  .site-header--enhanced .site-header__call span { display: none; }
+  .site-header--enhanced .site-header__call {
+    --button-hover: transparent;
+    justify-content: center;
+    min-width: 44px;
+    padding: 0;
+    border: 0;
+  }
+  .site-header--enhanced .site-header__call .button__label { display: none; }
   .site-header--enhanced .site-header__call svg { display: block; }
   .site-header__toggle span { transition: transform .28s var(--ease-out); }
 }
